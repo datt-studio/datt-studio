@@ -38,9 +38,27 @@ So thank you. To every member of The FWA jury who opened the site, spent time wi
 
 ## The same work, a second jury
 
-We submitted the same site to Awwwards. The nomination was dated 9 October 2026. The jury score did not reach the threshold for an Honorable Mention, and the result was no award. The user votes were separate and remain appreciated.
+We submitted the same site to Awwwards. The nomination was dated 9 October 2026. The jury score did not reach the 6.5 threshold required for an Honorable Mention, and the result was no award.
 
-Our community votes are in. Thank you to everyone who took the time to support DATT STUDIO and cast a vote.
+At the same time, seven selections from the build were curated by the Awwwards editorial team for the Elements inspiration gallery: six individual component captures and one responsive home view.
+
+| Featured Components |
+| --- |
+| Made to hold. Interactive Hero |
+| Interactive Services (Cursor Following) |
+| Split-Line Headline Reveals |
+| Interactive Recognition (Cursor Following) |
+| Accessible Motion Toggle & Inclusive UX |
+| Custom 404 (Missing Page) |
+| Home View (Desktop / Mobile) |
+
+Different juries and review formats can recognise different qualities in the same work. A jury score and an editorial selection measure different things, and we take both outcomes as useful feedback.
+
+We built the site with practical foundations alongside the visual craft: an interactive hero that responds without unnecessary bloat, motion control available from first load for visitors who prefer reduced movement, measured contrast, clear touch targets, and a structure designed to stay fast on older devices.
+
+Having those selections in the Awwwards Elements gallery, alongside a score of 78 from 52 judges on The FWA, reinforces that the underlying craft holds up across different review formats.
+
+Our community votes are in. Thank you to everyone who took the time to visit the site, support DATT STUDIO, and cast a vote.
 
 ## What happens next
 
