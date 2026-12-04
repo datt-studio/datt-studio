@@ -1,0 +1,22 @@
+version: 2
+
+# Keep the build supply chain current without a weekly manual audit. Patch and
+# minor npm updates are grouped so a normal week produces one reviewable PR
+# instead of dozens; major versions stay separate because Astro majors need a
+# deliberate migration.
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
+
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly

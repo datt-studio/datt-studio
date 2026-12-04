@@ -13,9 +13,15 @@ on:
     - cron: '0 6 * * *' # 06:00 UTC daily
   workflow_dispatch:
 
+# The job only needs to read the repository secret and POST to the deploy
+# hook, so the default GITHUB_TOKEN never needs write access.
+permissions:
+  contents: read
+
 jobs:
   rebuild:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Trigger Cloudflare rebuild
         env:
