@@ -14,17 +14,17 @@
     "@sanity/astro": "^3.2.10",
     "@sanity/client": "^7.12.0",
     "astro": "^5.18.2",
-    "date-fns": "^4.1.0",
+    "date-fns": "^4.4.0",
     "marked": "^5.1.0",
     "sanity": "^4.20.3"
   },
   "devDependencies": {
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/sitemap": "^3.7.7",
     "@astrojs/tailwind": "^6.0.2",
     "@sanity/cli": "^4.10.2",
-    "autoprefixer": "^10.4.22",
+    "autoprefixer": "^10.7.1",
     "baseline-browser-mapping": "^2.9.17",
-    "postcss": "^8.5.6",
+    "postcss": "^8.5.34",
     "tailwindcss": "^3.4.18"
   },
   "overrides": {
