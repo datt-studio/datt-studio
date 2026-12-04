@@ -11,7 +11,7 @@
     "news:og": "node scripts/news-og.mjs"
   },
   "dependencies": {
-    "@sanity/astro": "^3.2.10",
+    "@sanity/astro": "^4.1.1",
     "@sanity/client": "^7.12.0",
     "astro": "^5.18.2",
     "date-fns": "^4.1.0",
