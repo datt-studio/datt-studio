@@ -2,7 +2,7 @@
 title: "Scored 78 by 52 judges"
 date: 2026-10-25
 summary: "The FWA scored the site 78 out of 100 across 52 judges. We did not win Site of the Day. What the score says, and why it is worth publishing."
-cover: "/news/fwa-awwwards.webp"
+cover: "/news/scored-78-by-52-judges-cover.webp"
 coverAlt: "The DATT STUDIO homepage on desktop and mobile."
 draft: false
 ---
