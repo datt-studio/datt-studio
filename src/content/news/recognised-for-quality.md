@@ -2,7 +2,7 @@
 title: "Recognised for quality. Reaching the mark."
 date: 2026-10-01
 summary: "Special Kudos from the CSS Design Awards crew and judges, and Best UI Design, Best UX Design and Best Innovation by public vote. Four recognitions from one submission."
-cover: "/news/cssda-awards.webp"
+cover: "/news/og/recognised-for-quality.webp"
 coverAlt: "DATT STUDIO recognised at CSS Design Awards."
 draft: false
 ---

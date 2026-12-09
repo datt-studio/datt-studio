@@ -2,7 +2,7 @@
 title: "Site of the Day at CSS Winner"
 date: 2026-10-01
 summary: "Selected by the CSS Winner jury on design, usability, content and functionality, with a score of 7.7. Now qualified for Site of the Month."
-cover: "/news/csswinner-sotd.webp"
+cover: "/news/og/site-of-the-day-css-winner.webp"
 coverAlt: "DATT STUDIO, Site of the Day at CSS Winner."
 draft: false
 ---

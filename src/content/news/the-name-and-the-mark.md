@@ -2,7 +2,7 @@
 title: "We registered a logo and then decided it was not good enough"
 date: 2026-09-30
 summary: "How the name DATT was chosen, the first mark we registered, and why we kept drawing."
-cover: /assets/news/datt-mark-cover.webp
+cover: /news/og/the-name-and-the-mark.webp
 coverAlt: "The DATT Studio mark."
 ---
 

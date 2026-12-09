@@ -3,7 +3,7 @@ title: "From 6.66 MB to 128 KB"
 date: 2026-09-29
 summary: "What changed, what it cost, and what the numbers look like afterwards."
 draft: false
-cover: /assets/news/performance-cover.webp
+cover: /news/og/from-6-66-mb-to-128-kb.webp
 coverAlt: "Performance measurements taken while the homepage was being rebuilt."
 ---
 

@@ -2,7 +2,7 @@
 title: "We are in the running for three design awards"
 date: 2026-09-28
 summary: "Nominated at CSS Design Awards, The FWA and CSS Winner. Where we stand, and how judging works."
-cover: "/news/in-the-running.webp"
+cover: "/news/og/in-the-running.webp"
 coverAlt: "Still from the DATT Studio showreel."
 ---
 
