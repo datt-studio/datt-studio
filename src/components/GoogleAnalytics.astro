@@ -23,7 +23,13 @@ const { id } = Astro.props;
     }
   }
 
+  function isProductionHost() {
+    const host = window.location.hostname;
+    return host === 'dattstudio.com' || host === 'www.dattstudio.com';
+  }
+
   function initAnalytics() {
+    if (!isProductionHost()) return;
     const status = getConsentStatus();
 
     // 2. SET CONSENT DEFAULT (Important for Google Consent Mode v2)
@@ -55,6 +61,7 @@ const { id } = Astro.props;
   }
 
   function trackPageView() {
+    if (!isProductionHost()) return;
     if (typeof gtag === 'function') {
       gtag('event', 'page_view', {
         page_title: document.title,
