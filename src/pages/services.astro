@@ -58,32 +58,14 @@ import ServicesApproach from '../components/ServicesApproach.astro'; // Added Im
 
      Below 768px the nav has no SERVICES item to line up with and the copy
      already runs the full width. */
-  @media (min-width: 768px) {
+  /* Below 1024px the sections stack as a single column. From 1024px up the
+     label and copy split lines up with the SERVICES item in the nav. */
+  @media (min-width: 1024px) {
     #services-identities > div,
     #services-systems > div,
     #services-digital > div,
     #services-approach > div {
       grid-template-columns: minmax(0, var(--services-copy-left, 45%)) 1fr;
-    }
-  }
-
-  /* On a tablet Our Approach gives up the split altogether. The label and the
-     four steps are one reading column rather than two, so the steps get the
-     width of the section instead of the right-hand part of it and each one is
-     a comfortable measure rather than a column with the label beside it. The
-     column hangs off the SERVICES item like every other section here. At
-     1024px and up it keeps the two-column split like the other sections.
-
-     The label's own bottom margin is what the split needed, and md:mb-0 has
-     already taken it away at this width, so it is put back to keep the gap
-     between the label and the steps. */
-  @media (min-width: 768px) and (max-width: 1023px) {
-    #services-approach > div {
-      grid-template-columns: minmax(0, 1fr);
-      margin-left: var(--services-copy-left, 45%);
-    }
-    #services-approach > div > div:first-child {
-      margin-bottom: 3rem;
     }
   }
 </style>

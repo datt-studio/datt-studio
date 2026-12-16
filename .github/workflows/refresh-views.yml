@@ -10,7 +10,7 @@ name: Refresh article view counts
 
 on:
   schedule:
-    - cron: '0 6 * * *' # 06:00 UTC daily
+    - cron: '0 8 * * *' # 08:00 UTC daily (08:00 UK in winter)
   workflow_dispatch:
 
 # The job only needs to read the repository secret and POST to the deploy

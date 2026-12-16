@@ -122,7 +122,9 @@ import AboutPhilosophy from '../components/AboutPhilosophy.astro';
 
      Below 768px the nav has no SERVICES item to line up with and the copy
      already runs the full width. */
-  @media (min-width: 768px) {
+  /* Below 1024px the sections stack as a single column. From 1024px up the
+     label and copy split lines up with the SERVICES item in the nav. */
+  @media (min-width: 1024px) {
     #naming-section > div,
     #perspective-section > div,
     #thinking-section > div {
@@ -130,43 +132,7 @@ import AboutPhilosophy from '../components/AboutPhilosophy.astro';
     }
   }
 
-  /* --- TABLET AND MOBILE: THE MIDDLE OF THE PAGE IS TIGHTER ---
-     The same change as the homepage's own sections, and for the same reason.
-     Each of these is a screen tall with a label and a short block of copy in the
-     middle, so on a narrow window the height is nearly all empty: at 768x1024
-     there was 717px of nothing between Perspective's words and Thinking's, and
-     818px between Thinking and Philosophy. Read one after another it feels like a
-     slideshow of statements rather than a page.
 
-     The height is what produces that space, not the padding. The tallest of these
-     is under 350px of copy, so trimming the padding would move the gap by tens of
-     pixels while the section is still padded out to a screen. The height is what
-     has to come down, which is what this changes.
-
-     65svh is the value the homepage's statement sections use, which is the point:
-     these pages should feel like one site. It is a floor, not a height, so a
-     section with more to say than fits simply grows to hold it — Thinking on a
-     phone is the one that does.
-
-     `svh`, the small viewport height, and not the `screen` these are written in,
-     so on a phone the height is measured against what is actually visible rather
-     than against a viewport that includes the browser chrome. And not `dvh`, the
-     dynamic one, which looks equivalent and is not: `dvh` re-resolves every time
-     the phone's URL bar slides away, so these sections grew by the height of that
-     bar part-way through a scroll and pushed the copy the reader was already
-     looking at down the page under their thumb. `svh` is fixed for the life of
-     the page, so the space here is the space they saw when they arrived.
-
-     Desktop is untouched, above and below — where every viewport unit is the same
-     number anyway. */
-  @media (max-width: 1023px) {
-    #naming-section,
-    #perspective-section,
-    #thinking-section,
-    #philosophy-section {
-      min-height: 65svh;
-    }
-  }
 </style>
 
 <script is:inline>
