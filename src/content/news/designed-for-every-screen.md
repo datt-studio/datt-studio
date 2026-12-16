@@ -1,6 +1,6 @@
 ---
 title: "Designed for the screen in your hand"
-date: 2026-12-17
+date: 2026-12-16
 summary: "Why we design for mobile, tablet and desktop as deliberate experiences, and how clarity holds when space is limited."
 draft: false
 cover: /news/designed-for-every-screen-desktop.webp
