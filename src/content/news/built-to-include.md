@@ -49,7 +49,7 @@ Headings follow a clear structure: one `h1` per page, `h2` for sections, `h3` be
 
 We chose the palette, then measured it. A colour can look fine on a studio screen and be hard to read on a phone in daylight, so we checked contrast ratios rather than relying on how it felt.
 
-The live site is dark. On dark pages, body copy is `#B4B4B4` on `#000000`, 10.1:1, and quieter labels are `#7E7E7E`, 5.2:1. In the cookie banner, secondary links are `#808080` on `#0A0A0A`, 5.0:1. The Share label and the Link copied confirmation sit at `#808080` on black, 5.3:1.
+The live site is dark. On dark pages, body copy is `#B4B4B4` on `#0A0C0F`, 9.4:1, and quieter labels are `#7E7E7E`, 4.8:1. In the cookie banner, secondary links are `#808080` on `#0A0C0F`, 5.0:1. The Share label and the Link copied confirmation sit at `#808080` on `#0A0C0F`, 5.0:1.
 
 The light palette is retained as a fallback and for future iterations of the site: body copy `#131313` on `#FAFAFA`, 17.8:1, and the grey email link `#5F5F5F` on the same background, 6.1:1.
 
