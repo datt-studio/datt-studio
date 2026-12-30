@@ -76,6 +76,8 @@ Training models on work taken without permission is not innovation. It cuts out 
 
 Our work starts with context. What a brand needs to say, who it is for, where it will be seen. We make the calls on type, layout, motion, copy and what to cut, then check that the result still holds on a phone, with motion off, and in three years' time. That is the part we are accountable for. It is why we put our name to it.
 
+We came to this work to make things better. To make experiences worth using, not more complicated and not harder to live with. To leave something for another designer or developer to learn from and aim past. That is how a craft grows.
+
 Commission people who will stand behind the decisions. That is what a studio is for.
 
 ## What we would tell the industry
