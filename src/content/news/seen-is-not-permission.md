@@ -72,17 +72,21 @@ We have seen the same thing inside companies. People are asked to feed their own
 
 We are not interested in work made to blend in. A template, a generated lookalike, a page assembled from someone else's decisions, all of them start from the same average and stop there. They can fill a screen. They cannot carry a brand.
 
+Training models on work taken without permission is not innovation. It cuts out the skills that push the craft further and leaves copycat designs built on someone else's labour.
+
 Our work starts with context. What a brand needs to say, who it is for, where it will be seen. We make the calls on type, layout, motion, copy and what to cut, then check that the result still holds on a phone, with motion off, and in three years' time. That is the part we are accountable for. It is why we put our name to it.
 
 Commission people who will stand behind the decisions. That is what a studio is for.
 
 ## What we would tell the industry
 
-Read the terms before you claim anything. Look at where the buttons on a listing actually go. Check whether a free profile is being used to sell something to someone else. When your work appears somewhere you did not agree to, ask for it to be removed and keep a dated record of what was there.
+Read the terms before you claim anything. Look at where the buttons on a listing actually go. Check whether a free profile is being used to sell something to someone else. Do not wait to be told. Check whether your work is already listed, referenced or held in a dataset without permission, and if it is, ask for it to be removed and keep a dated record of what was there.
 
 Put the same answer where machines can read it. Publish `robots.txt`, add `noai, noimageai` to your meta tags and headers, and use bot protection at your host to turn away declared AI crawlers. Signals are voluntary. Enforcement gives them weight, and published terms give you a basis for a takedown request.
 
 You are entitled to say no. You are entitled to ask who is using your work, and for what. A portfolio is not a consent form.
+
+Put people first. Use AI to support the work, not to replace the people who make it. Stop backing platforms built to put whole industries out of business. Keep the decisions and the credit with the people who will answer for them.
 
 We make things to be seen, discussed and judged. We want them to inspire, to challenge the easy answer, and to push design further. Simpler patterns. Clearer choices. Digital experiences that help people do what they came to do, rather than keep them distracted.
 
